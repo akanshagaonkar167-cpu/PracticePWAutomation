@@ -6,6 +6,7 @@ import { XMLParser } from 'fast-xml-parser';
 import fs from 'fs';
 
 test('File Actions on GitHub - Upload File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
+    console.log('Upload file test');
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
