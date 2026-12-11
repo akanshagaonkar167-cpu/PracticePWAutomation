@@ -48,7 +48,7 @@ test('File Actions on GitHub - Download XML File', async ({ page }) => {
     const data = fs.readFileSync(FILE_DOWNLOADED, 'utf-8');
     const parser = new XMLParser({ ignoreAttributes: false });
     const xmlFile = parser.parse(data);
-    //console.log(JSON.stringify(xmlFile,null,2));
+    console.log(JSON.stringify(xmlFile,null,2));
     const playlist = xmlFile.testersTalk.channel.playlists.playlist;
     const cypressPlayList = playlist.find((p: any) => p.title === 'Cypress by Testers Talk');
     console.log(JSON.stringify(cypressPlayList, null, 2));
