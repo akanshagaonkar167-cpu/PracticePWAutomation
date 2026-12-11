@@ -1,0 +1,174 @@
+<testsuites id="" name="" tests="3" failures="1" skipped="0" errors="0" time="37.883421999999996">
+<testsuite name="Chapter4/02_Alert_Popups.spec.ts" timestamp="2026-12-10T04:28:23.151Z" hostname="chromium" tests="3" failures="1" skipped="0" time="37.871" errors="0">
+<testcase name="Alerts Test" classname="Chapter4/02_Alert_Popups.spec.ts" time="1.691">
+<system-out>
+<![CDATA[Dialog message: Sample alert and type is alert
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Alerts-Test-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Popup Test" classname="Chapter4/02_Alert_Popups.spec.ts" time="1.701">
+<system-out>
+<![CDATA[Dialog message: Are you sure? and type is confirm
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Popup-Test-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Prompt Test" classname="Chapter4/02_Alert_Popups.spec.ts" time="34.479">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/video.webm]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/error-context.md]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/trace.zip]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/video.webm]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/error-context.md]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/trace.zip]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/test-failed-1.png]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/video.webm]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/error-context.md]]
+
+[[ATTACHMENT|test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/trace.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).not.toBeVisible() failed" type="expect.not.toBeVisible">
+<![CDATA[  [chromium] › Chapter4/02_Alert_Popups.spec.ts:24:1 › Prompt Test ─────────────────────────────────
+
+    Error: expect(locator).not.toBeVisible() failed
+
+    Locator:  getByText('See a sample prompt', { exact: true })
+    Expected: not visible
+    Received: visible
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "not toBeVisible" getByText('See a sample prompt', { exact: true }) with timeout 10000ms
+      - waiting for getByText('See a sample prompt', { exact: true })
+        23 × locator resolved to <a onclick="window.prompt("What is your tool of choice?",navigator.appName)">See a sample prompt</a>
+           - unexpected value "visible"
+
+
+      30 |         console.log(`Dialog message: ${dialog.message()} and type is ${dialog.type()}`);
+      31 |     })
+    > 32 |     await expect(page.getByText("See a sample prompt", { exact: true })).not.toBeVisible();
+         |                                                                              ^
+      33 | })
+        at /Users/akanshabandekar/Documents/PlaywrightAutomation/Project2/tests/Chapter4/02_Alert_Popups.spec.ts:32:78
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).not.toBeVisible() failed
+
+    Locator:  getByText('See a sample prompt', { exact: true })
+    Expected: not visible
+    Received: visible
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "not toBeVisible" getByText('See a sample prompt', { exact: true }) with timeout 10000ms
+      - waiting for getByText('See a sample prompt', { exact: true })
+        23 × locator resolved to <a onclick="window.prompt("What is your tool of choice?",navigator.appName)">See a sample prompt</a>
+           - unexpected value "visible"
+
+
+      30 |         console.log(`Dialog message: ${dialog.message()} and type is ${dialog.type()}`);
+      31 |     })
+    > 32 |     await expect(page.getByText("See a sample prompt", { exact: true })).not.toBeVisible();
+         |                                                                              ^
+      33 | })
+        at /Users/akanshabandekar/Documents/PlaywrightAutomation/Project2/tests/Chapter4/02_Alert_Popups.spec.ts:32:78
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).not.toBeVisible() failed
+
+    Locator:  getByText('See a sample prompt', { exact: true })
+    Expected: not visible
+    Received: visible
+    Timeout:  10000ms
+
+    Call log:
+      - Expect "not toBeVisible" getByText('See a sample prompt', { exact: true }) with timeout 10000ms
+      - waiting for getByText('See a sample prompt', { exact: true })
+        23 × locator resolved to <a onclick="window.prompt("What is your tool of choice?",navigator.appName)">See a sample prompt</a>
+           - unexpected value "visible"
+
+
+      30 |         console.log(`Dialog message: ${dialog.message()} and type is ${dialog.type()}`);
+      31 |     })
+    > 32 |     await expect(page.getByText("See a sample prompt", { exact: true })).not.toBeVisible();
+         |                                                                              ^
+      33 | })
+        at /Users/akanshabandekar/Documents/PlaywrightAutomation/Project2/tests/Chapter4/02_Alert_Popups.spec.ts:32:78
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/trace.zip
+    Usage:
+
+        npx playwright show-trace ../test-results/Chapter4-02_Alert_Popups-Prompt-Test-chromium-retry2/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

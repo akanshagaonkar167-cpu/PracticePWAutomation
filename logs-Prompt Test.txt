@@ -1,0 +1,1 @@
+[Docsy] ScrollSpy patch applied successfully
