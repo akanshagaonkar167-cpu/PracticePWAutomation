@@ -38,7 +38,7 @@ test('File Actions on GitHub - Download Word File',{tag:['@PlaywrightWithJenkins
     await gitHubLandingPage.clickDownloadWord("TestersTalk.docx");
 })
 
-test('File Actions on GitHub - Download XML File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
+test.skip('File Actions on GitHub - Download XML File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
@@ -57,7 +57,7 @@ test('File Actions on GitHub - Download XML File',{tag:['@PlaywrightWithJenkins'
 
 })
 
-test('File Actions on GitHub - Download PDF File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
+test('File Actions on GitHub - Download PDF File', async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);

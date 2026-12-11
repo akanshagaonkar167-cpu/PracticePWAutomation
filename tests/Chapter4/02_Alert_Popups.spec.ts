@@ -1,5 +1,5 @@
 import { test, expect } from '../../src/fixtures/TestFixture';
-test('Alerts Test', async ({ page, browser }) => {
+test('Alerts Test',{tag:['@PlaywrightWithJenkins']}, async ({ page, browser }) => {
     await page.goto('https://www.selenium.dev/documentation/webdriver/interactions/alerts/');
     await expect(page.getByRole('heading', { name: 'JavaScript alerts, prompts and confirmations' })).toBeVisible();
     page.once('dialog', dialog => {
@@ -10,7 +10,7 @@ test('Alerts Test', async ({ page, browser }) => {
 })
 
 //Confirmation alert
-test('Popup Test', async ({ page, browser }) => {
+test('Popup Test',{tag:['@PlaywrightWithJenkins']}, async ({ page, browser }) => {
     await page.goto('https://www.selenium.dev/documentation/webdriver/interactions/alerts/');
     await expect(page.getByRole('heading', { name: 'JavaScript alerts, prompts and confirmations' })).toBeVisible();
 
@@ -21,7 +21,7 @@ test('Popup Test', async ({ page, browser }) => {
     await page.getByText("See a sample confirm", { exact: true }).click();
 })
 //prompt alert
-test('Prompt Test', async ({ page, browser }) => {
+test('Prompt Test',{tag:['@PlaywrightWithJenkins']}, async ({ page, browser }) => {
     await page.goto('https://www.selenium.dev/documentation/webdriver/interactions/alerts/');
     await expect(page.getByRole('heading', { name: 'JavaScript alerts, prompts and confirmations' })).toBeVisible();
 console.log('Executing prompt alert case');
