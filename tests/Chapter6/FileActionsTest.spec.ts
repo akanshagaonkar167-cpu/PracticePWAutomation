@@ -5,7 +5,7 @@ import ExcelJS from 'exceljs';
 import { XMLParser } from 'fast-xml-parser';
 import fs from 'fs';
 
-test('File Actions on GitHub - Upload File', async ({ page }) => {
+test('File Actions on GitHub - Upload File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
@@ -14,7 +14,7 @@ test('File Actions on GitHub - Upload File', async ({ page }) => {
     await gitHubLandingPage.validateFileUpload("Selected: screenshot.png");
 })
 
-test('File Actions on GitHub - Download Excel File', async ({ page }) => {
+test('File Actions on GitHub - Download Excel File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
@@ -30,7 +30,7 @@ test('File Actions on GitHub - Download Excel File', async ({ page }) => {
 
 })
 
-test('File Actions on GitHub - Download Word File', async ({ page }) => {
+test('File Actions on GitHub - Download Word File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
@@ -38,7 +38,7 @@ test('File Actions on GitHub - Download Word File', async ({ page }) => {
     await gitHubLandingPage.clickDownloadWord("TestersTalk.docx");
 })
 
-test('File Actions on GitHub - Download XML File', async ({ page }) => {
+test('File Actions on GitHub - Download XML File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
@@ -57,7 +57,7 @@ test('File Actions on GitHub - Download XML File', async ({ page }) => {
 
 })
 
-test('File Actions on GitHub - Download PDF File', async ({ page }) => {
+test('File Actions on GitHub - Download PDF File',{tag:['@PlaywrightWithJenkins']}, async ({ page }) => {
     const gitHubLoginPage = new GitHubLoginPage(page);
     await gitHubLoginPage.login('TestersTalk', 'TestersTalk', 'Default');
     const gitHubLandingPage = new GitHubLandingPage(page);
